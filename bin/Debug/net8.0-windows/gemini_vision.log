@@ -1,0 +1,104 @@
+[19:58:54] Starting image analysis...
+[19:58:54] Calling API with model: gemini-2.0-flash
+[19:58:54] API Error (TooManyRequests): {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a
+[19:58:54] Primary model failed, trying fallback model...
+[19:58:54] Calling API with model: gemini-1.5-flash
+[19:58:54] API Error (NotFound): {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available model
+[19:58:54] Using fallback analysis...
+[19:59:51] Starting image analysis...
+[19:59:51] Calling API with model: gemini-2.0-flash
+[19:59:51] API Error (TooManyRequests): {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a
+[19:59:51] Primary model failed, trying fallback model...
+[19:59:51] Calling API with model: gemini-1.5-flash
+[19:59:51] API Error (NotFound): {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available model
+[19:59:51] Using fallback analysis...
+[20:00:21] Starting image analysis...
+[20:00:21] Calling API with model: gemini-2.0-flash
+[20:00:22] API Error (TooManyRequests): {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a
+[20:00:22] Primary model failed, trying fallback model...
+[20:00:22] Calling API with model: gemini-1.5-flash
+[20:00:22] API Error (NotFound): {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available model
+[20:00:22] Using fallback analysis...
+[20:02:20] Starting image analysis...
+[20:02:20] Calling API with model: gemini-2.0-flash
+[20:02:20] API Error (TooManyRequests): {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a
+[20:02:20] Primary model failed, trying fallback model...
+[20:02:20] Calling API with model: gemini-1.5-flash
+[20:02:20] API Error (NotFound): {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available model
+[20:02:20] Using fallback analysis...
+[20:02:47] Starting image analysis...
+[20:02:47] Calling API with model: gemini-2.0-flash
+[20:02:47] API Error (TooManyRequests): {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a
+[20:02:47] Primary model failed, trying fallback model...
+[20:02:47] Calling API with model: gemini-1.5-flash
+[20:02:48] API Error (NotFound): {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available model
+[20:02:48] Using fallback analysis...
+[20:03:53] Starting image analysis...
+[20:03:53] Calling API with model: gemini-2.0-flash
+[20:03:54] API Error (TooManyRequests): {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a
+[20:03:54] Primary model failed, trying fallback model...
+[20:03:54] Calling API with model: gemini-1.5-flash
+[20:03:54] API Error (NotFound): {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available model
+[20:03:54] Using fallback analysis...
+[20:05:30] Starting image analysis...
+[20:05:30] Calling API with model: gemini-2.5-flash
+[20:05:31] API Error (TooManyRequests): {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a
+[20:05:31] Primary model failed, trying fallback model...
+[20:05:31] Calling API with model: gemini-1.5-flash
+[20:05:31] API Error (NotFound): {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available model
+[20:05:31] Using fallback analysis...
+[20:08:43] Starting image analysis...
+[20:08:43] Calling API with model: gemini-2.5-flash
+[20:08:45] API Error (TooManyRequests): {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-a
+[20:08:45] Primary model failed, trying fallback model...
+[20:08:45] Calling API with model: gemini-1.5-flash
+[20:08:45] API Error (NotFound): {
+  "error": {
+    "code": 404,
+    "message": "models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available model
+[20:08:45] Using fallback analysis...
